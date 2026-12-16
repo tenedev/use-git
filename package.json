@@ -50,7 +50,7 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.11",
     "@types/node": "^24.19.2",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
